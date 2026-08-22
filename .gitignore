@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+
+# 编译产物
+*.exe
+*.out
+/bin/
+go-journey
+
+# 本地环境/编辑器(视需要保留 .vscode)
+*.log
